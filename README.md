@@ -95,7 +95,6 @@ The AI agent automatically selects the correct Notion MCP tool and executes the 
 * AutoGen
 * OpenRouter API
 * Notion MCP
-* pyngrok
 * Node.js (for MCP Remote)
 
 ### Frontend
@@ -255,8 +254,6 @@ Create a `.env` file in the project root:
 OPEN_ROUTER_API_KEY=your_openrouter_api_key
 
 NOTION_TOKEN=your_notion_token
-
-NGROK_AUTH_TOKEN=your_ngrok_auth_token
 ```
 
 ### Where to Get the Keys
@@ -274,12 +271,6 @@ NGROK_AUTH_TOKEN=your_ngrok_auth_token
 3. Add it to `NOTION_TOKEN`.
 4. Share your Notion pages/databases with the integration.
 
-#### ngrok Auth Token
-
-1. Create an ngrok account.
-2. Generate an auth token.
-3. Add it to `NGROK_AUTH_TOKEN`.
-
 ### 5. Run the Application
 
 ```bash
@@ -291,8 +282,6 @@ The application starts locally at:
 ```text
 http://127.0.0.1:5000
 ```
-
-An ngrok public URL is automatically generated for external access.
 
 ---
 
@@ -431,7 +420,7 @@ The dashboard provides:
 
 The frontend UI was generated using **Lovable AI** and integrated into the project by the author.
 
-Backend architecture, AutoGen orchestration, Flask APIs, Notion MCP integration, debugging, deployment setup, and application logic were implemented by the author.
+Backend architecture, AutoGen orchestration, Flask APIs, Notion MCP integration, debugging, and application logic were implemented by the author.
 
 ---
 

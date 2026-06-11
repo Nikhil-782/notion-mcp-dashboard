@@ -1,5 +1,5 @@
 (() => {
-  const BACKEND_URL = "https://hut-why-gulf.ngrok-free.dev";
+  const BACKEND_URL = "http://127.0.0.1:5000";
   const HEALTH_ENDPOINT = `${BACKEND_URL}/health`;
   const RUN_ENDPOINT = `${BACKEND_URL}/run`;
   // Elements

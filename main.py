@@ -4,11 +4,9 @@ from Team.team import get_team
 from flask import Flask, jsonify, request, render_template
 from flask_cors import CORS
 import os
-from pyngrok import ngrok
 from dotenv import load_dotenv
 load_dotenv()
 
-NGROK_AUTH_TOKEN=os.environ.get('NGROK_AUTH_TOKEN')
 team = get_team()
 
 async def orchestrate(task):
@@ -61,6 +59,4 @@ def run():
 
 if __name__ == '__main__':
     port = 5000
-    public_url = ngrok.connect(port)
-    print(f"Public URL:{public_url} \n\n")
     app.run(port=port)
